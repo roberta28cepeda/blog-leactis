@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Administrador só paga pelo erro se tiverem prova do estrago — Blog Leactis</title>
+<meta name="description" content="O TJ-SP reformou condenação de R$ 6,7 milhões contra um ex-administrador: existe presunção de culpa, mas ela não dispensa prova do dano e do nexo causal. Veja o que isso muda pra quem administra a própria empresa.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta property="og:title" content="Administrador só paga pelo erro se tiverem prova do estrago — Blog Leactis">
+<meta property="og:description" content="O TJ-SP reformou condenação de R$ 6,7 milhões contra um ex-administrador: existe presunção de culpa, mas ela não dispensa prova do dano e do nexo causal. Veja o que isso muda pra quem administra a própria empresa.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.leactis.com.br/tjsp-administrador-prova-dano-nexo-causal.html">
+<meta property="og:image" content="https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<style>
+
+  :root{
+    --bg:#F4FAFA;
+    --card:#FFFFFF;
+    --ink:#0D2B33;
+    --text:#33505A;
+    --muted:#6E8A8F;
+    --cyan:#0FA89C;
+    --cyan-dark:#0C8478;
+    --border:#DCEDEC;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg);
+    min-height:100vh;
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+  }
+  a{ color:var(--cyan-dark); text-decoration:none; }
+  header.site{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:22px 24px;
+    max-width:760px;
+    margin:0 auto;
+    border-bottom:1px solid var(--border);
+  }
+  header.site .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+  }
+  header.site .brand img{ width:28px; height:28px; }
+  header.site .brand span{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:0.12em;
+    color:var(--cyan-dark);
+  }
+  header.site nav a{
+    font-family:'Inter',sans-serif;
+    font-size:13px;
+    color:var(--muted);
+    margin-left:20px;
+    text-decoration:none;
+  }
+  main{
+    max-width:680px;
+    margin:0 auto;
+    padding:36px 24px 60px;
+  }
+  main.wide{ max-width:760px; }
+  footer.site{
+    max-width:760px;
+    margin:0 auto;
+    padding:24px;
+    border-top:1px solid var(--border);
+    font-family:'Inter',sans-serif;
+    font-size:11.5px;
+    color:var(--muted);
+    text-align:center;
+  }
+  .breadcrumb{
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    color:var(--cyan-dark);
+    margin-bottom:20px;
+    display:block;
+    text-decoration:none;
+  }
+  .meta-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:14px;
+  }
+  .kicker{
+    font-family:'Inter',sans-serif;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .dot{ color:var(--border); }
+  .reading-time{
+    font-family:'Inter',sans-serif;
+    font-size:11px;
+    color:var(--muted);
+  }
+  .tags{
+    display:flex;
+    gap:8px;
+    margin-bottom:18px;
+    flex-wrap:wrap;
+  }
+  .tag{
+    display:inline-block;
+    font-family:'Inter',sans-serif;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:0.03em;
+    color:var(--cyan-dark);
+    background:rgba(15,168,156,0.10);
+    border:1px solid rgba(15,168,156,0.25);
+    border-radius:999px;
+    padding:3px 10px;
+    margin-right:6px;
+    margin-bottom:6px;
+  }
+  article h1{
+    font-family:'Playfair Display',serif;
+    font-size:34px;
+    line-height:1.2;
+    color:var(--ink);
+    margin-bottom:22px;
+  }
+  article h1 em{ color:var(--cyan-dark); font-style:italic; }
+  article h2{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+    line-height:1.3;
+    color:var(--ink);
+    margin:34px 0 14px 0;
+  }
+  article img.cover{
+    width:100%;
+    border-radius:8px;
+    margin-bottom:8px;
+    display:block;
+    box-shadow:0 4px 16px rgba(13,43,51,0.10);
+  }
+  .caption{
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    color:var(--muted);
+    margin-bottom:26px;
+  }
+  article p{
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    color:var(--text);
+    margin-bottom:18px;
+  }
+  article strong{ color:var(--cyan-dark); }
+  article ul{
+    margin:0 0 22px 0;
+    padding:0;
+    list-style:none;
+  }
+  article ul li{
+    font-family:'Inter',sans-serif;
+    font-size:15px;
+    line-height:1.6;
+    color:var(--text);
+    padding:12px 0;
+    border-top:1px solid var(--border);
+  }
+  article ul li:last-child{ border-bottom:1px solid var(--border); }
+  article ul li strong{ color:var(--cyan-dark); }
+  .callout{
+    margin:24px 0;
+    padding:18px 20px;
+    background:rgba(15,168,156,0.06);
+    border-left:3px solid var(--cyan);
+    border-radius:0 8px 8px 0;
+    font-family:'Inter',sans-serif;
+    font-size:14.5px;
+    line-height:1.6;
+    color:var(--text);
+  }
+  .callout strong{ color:var(--ink); }
+  .source-box{
+    margin-top:34px;
+    padding:16px 18px;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:8px;
+    font-family:'Inter',sans-serif;
+    font-size:13px;
+    color:var(--muted);
+    line-height:1.6;
+  }
+  .share-row{
+    display:flex;
+    gap:10px;
+    margin:30px 0;
+    flex-wrap:wrap;
+  }
+  .share-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    font-family:'Inter',sans-serif;
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--cyan-dark);
+    background:rgba(15,168,156,0.08);
+    border:1px solid rgba(15,168,156,0.25);
+    border-radius:999px;
+    padding:8px 16px;
+    text-decoration:none;
+  }
+  .share-btn.whatsapp{ color:#1DA851; background:rgba(29,168,81,0.08); border-color:rgba(29,168,81,0.25); }
+  .inline-signup{
+    margin:44px 0 10px;
+    padding:28px 24px;
+    background:linear-gradient(135deg, rgba(15,168,156,0.07), rgba(15,168,156,0.02));
+    border:1px solid rgba(15,168,156,0.25);
+    border-radius:14px;
+  }
+  .inline-signup h3{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  .inline-signup p{
+    font-family:'Inter',sans-serif;
+    font-size:13.5px;
+    color:var(--text);
+    margin-bottom:16px;
+  }
+  .inline-signup form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .inline-signup input{
+    width:100%;
+    padding:12px 14px;
+    border-radius:8px;
+    border:1px solid var(--border);
+    background:#FFFFFF;
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    outline:none;
+  }
+  .inline-signup input:focus{ border-color:var(--cyan); }
+  .inline-signup button{
+    padding:13px;
+    border:none;
+    border-radius:8px;
+    background:var(--cyan);
+    color:#FFFFFF;
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:13.5px;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    cursor:pointer;
+  }
+  .inline-signup .fine{
+    font-family:'Inter',sans-serif;
+    font-size:10.5px;
+    color:var(--muted);
+    margin-top:10px;
+  }
+  .related{
+    margin-top:48px;
+  }
+  .related h3{
+    font-family:'Playfair Display',serif;
+    font-size:19px;
+    color:var(--ink);
+    margin-bottom:16px;
+  }
+  .related-grid{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .related-card{
+    display:block;
+    padding:14px 16px;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:10px;
+    font-family:'Inter',sans-serif;
+  }
+  .related-card:hover{ border-color:var(--cyan); }
+  .related-card .rc-tag{
+    font-size:10.5px;
+    color:var(--muted);
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+    margin-bottom:4px;
+  }
+  .related-card .rc-title{
+    font-family:'Playfair Display',serif;
+    font-size:16px;
+    color:var(--ink);
+  }
+  .post-card{
+    display:block;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:22px 24px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(13,43,51,0.04);
+    transition:border-color 0.15s, box-shadow 0.15s;
+  }
+  .post-card:hover{ border-color:var(--cyan); box-shadow:0 4px 14px rgba(13,43,51,0.08); }
+  .post-card .data{
+    font-family:'Inter',sans-serif;
+    font-size:11px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:8px;
+  }
+  .post-card h2{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+    line-height:1.25;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  .post-card p{
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    line-height:1.55;
+    color:var(--text);
+  }
+  h1.page-title{
+    font-family:'Playfair Display',serif;
+    font-size:32px;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  p.page-sub{
+    font-family:'Inter',sans-serif;
+    font-size:14.5px;
+    color:var(--muted);
+    margin-bottom:32px;
+  }
+  footer.site{ text-align:center; }
+  .contact-row{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+    margin-top:14px;
+    padding-top:14px;
+    border-top:1px solid var(--border);
+  }
+  .contact-row a{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    color:var(--muted);
+    text-decoration:none;
+  }
+  .contact-row a:hover{ color:var(--cyan-dark); }
+  .wa-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:56px;
+    height:56px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 4px 14px rgba(0,0,0,0.25);
+    z-index:999;
+    text-decoration:none;
+  }
+  .wa-float svg{ width:28px; height:28px; }
+  .wa-float:hover{ opacity:0.92; }
+  @media (max-width: 640px){
+    header.site{ padding:16px 18px; }
+    header.site .brand span{ font-size:13px; }
+    header.site nav a{ font-size:12px; margin-left:12px; }
+    main{ padding:24px 18px 50px; }
+    h1.page-title{ font-size:26px; }
+    p.page-sub{ font-size:13.5px; }
+    article h1{ font-size:26px; margin-bottom:16px; }
+    article h2{ font-size:19px; margin:26px 0 12px 0; }
+    article p{ font-size:15px; line-height:1.65; }
+    article ul li{ font-size:14px; }
+    .post-card{ padding:18px 18px; }
+    .post-card h2{ font-size:19px; }
+    .inline-signup{ padding:22px 18px; }
+    .inline-signup h3{ font-size:18px; }
+    .wa-float{ width:50px; height:50px; bottom:16px; right:16px; }
+    .wa-float svg{ width:24px; height:24px; }
+    .share-row{ gap:8px; }
+    .share-btn{ font-size:11.5px; padding:7px 13px; }
+    .contact-row{ gap:10px; flex-direction:column; align-items:center; }
+  }
+  @media (min-width: 641px) and (max-width: 1024px){
+    main{ padding:32px 28px 56px; }
+    article h1{ font-size:30px; }
+  }
+  img{ max-width:100%; height:auto; }
+  html{ -webkit-text-size-adjust:100%; overflow-x:hidden; }
+  body{ overflow-x:hidden; }
+</style>
+</head>
+<body>
+<header class="site">
+  <a href="index.html" class="brand">
+    <img src="logo.png" alt="Leactis">
+    <span>LEACTIS BLOG</span>
+  </a>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="https://newsletter.leactis.com.br">Newsletter</a>
+  </nav>
+</header>
+
+<main>
+  <a href="index.html" class="breadcrumb">&larr; Voltar ao blog</a>
+  <article>
+    <div class="meta-row">
+      <span class="kicker">Societário · Decisão recente · 9 de dezembro de 2026</span>
+      <span class="dot">·</span>
+      <span class="reading-time">4 min de leitura</span>
+    </div>
+    <div class="tags"><span class="tag">Empresarial</span><span class="tag">Jurídico</span></div>
+    <h1>Administrador só paga pelo erro se <em>tiverem prova do estrago</em></h1>
+    <img class="cover" src="https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Martelo de juiz sobre mesa de madeira, símbolo de decisão judicial">
+    <div class="caption">O TJ-SP reformou condenação de R$ 6,7 milhões contra ex-administrador de empresa, por falta de prova do dano e do nexo causal.</div>
+    <p>Se você administra a própria empresa — mesmo que seja uma LTDA pequena, ou um negócio que você toca sozinho — já deve ter se perguntado: "e se algo der errado, eu respondo com meu próprio bolso?" Uma decisão recente do Tribunal de Justiça de São Paulo ajuda a responder isso, e a resposta é mais tranquilizadora do que parece.</p>
+    <h2>O caso que foi parar no tribunal</h2>
+    <p>Um ex-diretor-superintendente, que administrou uma seguradora entre 2001 e 2004, tinha sido condenado em primeira instância a pagar <strong>R$ 6,7 milhões</strong> por supostos prejuízos causados à empresa, que depois foi à falência. A 1ª Câmara Reservada de Direito Empresarial do TJ-SP reverteu essa condenação e julgou o pedido improcedente.</p>
+    <p>O motivo não foi "provar que ele fez tudo certo". Foi outra coisa, mais importante de entender: quem cobrou o administrador não conseguiu provar que o prejuízo realmente aconteceu por causa das decisões dele.</p>
+    <h2>Existe presunção de culpa — mas ela não é suficiente sozinha</h2>
+    <p>A lei trata a responsabilidade de quem administra uma empresa como <strong>subjetiva</strong>, com uma presunção relativa de culpa quando ele age em nome da sociedade. Só que presunção de culpa não é a mesma coisa que condenação automática. O tribunal foi claro: essa presunção <strong>não dispensa a prova do dano e da relação causal</strong> entre a decisão do administrador e o prejuízo alegado.</p>
+    <p>Ou seja: não basta a empresa ter dado errado, nem bastava provar que o administrador tomou aquela decisão. Era preciso provar que foi aquela decisão específica que causou aquele prejuízo específico — e esse ônus é de quem está cobrando, não do administrador.</p>
+    <div class="callout"><strong>Detalhe importante:</strong> o tribunal também lembrou que uma eventual absolvição criminal do administrador (por falta de provas, por exemplo) não livra ele automaticamente da responsabilidade civil — mas o inverso também vale: a solidariedade entre os réus não substitui a prova de que aquele administrador específico causou aquele dano específico.</div>
+    <h2>O que isso muda pra quem administra uma empresa pequena</h2>
+    <p>Na prática, quem toca o próprio negócio não vive sob risco automático de perder tudo porque uma decisão não deu certo. Decisão de negócio que não funcionou — por si só — não é motivo pra responder com patrimônio pessoal. O que pesa contra o administrador é a combinação de três coisas: culpa na decisão, dano concreto, e prova de que um causou o outro.</p>
+    <ul>
+      <li><strong>Errar não é o mesmo que ser negligente</strong> — uma decisão de gestão que não deu certo, tomada com informação razoável na época, é risco do negócio, não culpa do administrador</li>
+      <li><strong>Quem acusa é quem precisa provar</strong> — o ônus de provar o dano e o nexo causal é de quem está cobrando, não seu</li>
+      <li><strong>Documentar decisões importantes protege você</strong> — atas de reunião, e-mails e pareceres que mostram a base da decisão são a melhor defesa se algo for questionado depois</li>
+    </ul>
+    <h2>Como se proteger de verdade</h2>
+    <p>Mesmo com a lei do seu lado, o ideal é não depender só disso. Algumas práticas simples reduzem bastante o risco de uma cobrança pessoal prosperar lá na frente:</p>
+    <ul>
+      <li><strong>Registre por escrito</strong> as decisões relevantes — mesmo que seja um e-mail resumindo o que foi decidido e por quê</li>
+      <li><strong>Separe o patrimônio pessoal do da empresa</strong> — contas, cartões e despesas misturados são o primeiro argumento usado contra o administrador em qualquer disputa</li>
+      <li><strong>Mantenha a contabilidade em dia</strong> — números organizados são prova a seu favor na hora de mostrar que a decisão fazia sentido com a informação disponível</li>
+      <li><strong>Avalie um seguro de responsabilidade civil para administradores (D&O)</strong> — mesmo pra empresas menores, o custo costuma ser baixo perto da proteção que oferece</li>
+    </ul>
+    <div class="source-box">Fontes: TJ-SP, 1ª Câmara Reservada de Direito Empresarial, Apelação Cível nº 0191609-59.2006.8.26.0100, rel. des. Azuma Nishi; precedente citado: STJ, REsp 1.943.829/RJ, rel. min. Nancy Andrighi.</div>
+    <div class="share-row">
+      <a class="share-btn whatsapp" href="https://wa.me/?text=Administrador%20s%C3%B3%20paga%20pelo%20erro%20se%20tiverem%20prova%20do%20estrago%20https://blog.leactis.com.br/tjsp-administrador-prova-dano-nexo-causal.html" target="_blank">↗ WhatsApp</a>
+      <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https://blog.leactis.com.br/tjsp-administrador-prova-dano-nexo-causal.html" target="_blank">↗ LinkedIn</a>
+    </div>
+    <div class="inline-signup">
+      <h3>Quer receber isso direto no seu e-mail?</h3>
+      <p>Toda vez que sair uma notícia tributária, jurídica ou de gestão relevante, você recebe primeiro.</p>
+      <form method="POST" action="https://13f7d092.sibforms.com/serve/MUIFAAh9WOS6b53FCtRL2zTYEEeeseFob9GGWHhwh-f-BeLFgb1XJ1O2Ql5ZT1S8UxTym1rJI_LUv2ivBKUbn9MW_6FNd2WnA7Dd9gVvIVG3jCiJ887FtpNEcJGBI8mvkejy8U35r_DwImvWMBwp5e2RJJmVZ-6PphFNBkeLGY1OyqD5EPVV7Dnku4Py57hKmOa5F4rsxm-SNcvlaw==">
+        <input type="text" name="NOME" placeholder="Seu nome" required>
+        <input type="text" name="EMAIL" placeholder="seu@email.com" required>
+        <button type="submit">Quero receber</button>
+      </form>
+      <div class="fine">Sem spam. Você pode cancelar a inscrição quando quiser.</div>
+    </div>
+    <div class="related">
+      <h3>Leia também</h3>
+      <div class="related-grid">
+        <a href="prescricao-dez-anos-ex-dirigente-associacao.html" class="related-card">
+          <div class="rc-tag">Empresarial</div>
+          <div class="rc-title">Prescrição decenal para responsabilizar ex-dirigente de associação</div>
+        </a>
+        <a href="stj-dissolucao-sociedade-apuracao-haveres.html" class="related-card">
+          <div class="rc-tag">Empresarial</div>
+          <div class="rc-title">Sem contrato claro entre sócios, até a Justiça se perde nas contas</div>
+        </a>
+        <a href="bem-familia-garantia-divida-empresa.html" class="related-card">
+          <div class="rc-tag">Empresarial</div>
+          <div class="rc-title">Não era sócia da empresa — mas quase perdeu a casa pela dívida dela</div>
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site">
+  © Leactis · Conteúdo tributário, jurídico e de gestão, sem enrolação
+  <div class="contact-row">
+    <a href="https://instagram.com/leactis.consultoria" target="_blank">@leactis.consultoria</a>
+    <a href="https://wa.me/5521986956773" target="_blank">WhatsApp (21) 98695-6773</a>
+    <a href="mailto:contato@leactis.com.br">contato@leactis.com.br</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5521986956773" target="_blank" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.61 1.912 6.482L4 29l7.72-1.877A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.77 9.77 0 0 1-4.98-1.363l-.357-.213-4.583 1.114 1.128-4.464-.234-.367A9.78 9.78 0 0 1 5.182 15c0-5.964 4.854-10.818 10.819-10.818S26.818 9.036 26.818 15 21.965 24.818 16.001 24.818zm5.605-8.14c-.307-.154-1.816-.897-2.098-.999-.281-.103-.486-.154-.69.153-.205.308-.792.999-.97 1.204-.179.205-.358.23-.665.077-.307-.154-1.297-.478-2.47-1.523-.913-.814-1.53-1.82-1.708-2.128-.179-.307-.019-.473.135-.626.138-.138.307-.358.46-.537.154-.18.205-.307.307-.512.103-.205.051-.384-.026-.537-.077-.154-.69-1.663-.945-2.278-.249-.598-.502-.517-.69-.527l-.588-.01c-.205 0-.537.077-.818.384s-1.075 1.05-1.075 2.56 1.1 2.97 1.253 3.175c.154.205 2.166 3.307 5.248 4.637.733.316 1.305.505 1.751.646.735.234 1.404.201 1.933.122.59-.088 1.816-.742 2.072-1.459.256-.716.256-1.331.179-1.459-.077-.128-.282-.205-.589-.358z"/>
+  </svg>
+</a>
+
+</body>
+</html>

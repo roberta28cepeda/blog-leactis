@@ -1,1 +1,941 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Leactis — Tributário, jurídico e gestão sem enrolação</title>
+<meta name="description" content="Conteúdo tributário, jurídico e de gestão para pessoas físicas, autônomos e pequenas e médias empresas, sem juridiquês.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta property="og:title" content="Blog Leactis — Tributário, jurídico e gestão sem enrolação">
+<meta property="og:description" content="Conteúdo tributário, jurídico e de gestão para pessoas físicas, autônomos e pequenas e médias empresas, sem juridiquês.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blog.leactis.com.br/index.html">
+<link rel="alternate" type="application/rss+xml" title="Blog Leactis" href="feed.xml">
+<style>
+
+  :root{
+    --bg:#F4FAFA;
+    --card:#FFFFFF;
+    --ink:#0D2B33;
+    --text:#33505A;
+    --muted:#6E8A8F;
+    --cyan:#0FA89C;
+    --cyan-dark:#0C8478;
+    --border:#DCEDEC;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg);
+    min-height:100vh;
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+  }
+  a{ color:var(--cyan-dark); text-decoration:none; }
+  header.site{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:22px 24px;
+    max-width:760px;
+    margin:0 auto;
+    border-bottom:1px solid var(--border);
+  }
+  header.site .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+  }
+  header.site .brand img{ width:28px; height:28px; }
+  header.site .brand span{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:0.12em;
+    color:var(--cyan-dark);
+  }
+  header.site nav a{
+    font-family:'Inter',sans-serif;
+    font-size:13px;
+    color:var(--muted);
+    margin-left:20px;
+    text-decoration:none;
+  }
+  main{
+    max-width:760px;
+    margin:0 auto;
+    padding:36px 24px 60px;
+  }
+  footer.site{
+    max-width:760px;
+    margin:0 auto;
+    padding:24px;
+    border-top:1px solid var(--border);
+    font-family:'Inter',sans-serif;
+    font-size:11.5px;
+    color:var(--muted);
+    text-align:center;
+  }
+  .contact-row{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+    margin-top:14px;
+    padding-top:14px;
+    border-top:1px solid var(--border);
+  }
+  .contact-row a{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:'Inter',sans-serif;
+    font-size:12px;
+    color:var(--muted);
+    text-decoration:none;
+  }
+  .contact-row a:hover{ color:var(--cyan-dark); }
+
+  .tag{
+    display:inline-block;
+    font-family:'Inter',sans-serif;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:0.03em;
+    color:var(--cyan-dark);
+    background:rgba(15,168,156,0.10);
+    border:1px solid rgba(15,168,156,0.25);
+    border-radius:999px;
+    padding:3px 10px;
+    margin-right:6px;
+    margin-bottom:6px;
+  }
+
+  h1.page-title{
+    font-family:'Playfair Display',serif;
+    font-size:32px;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  p.page-sub{
+    font-family:'Inter',sans-serif;
+    font-size:14.5px;
+    color:var(--muted);
+    margin-bottom:32px;
+  }
+
+  .post-card{
+    display:block;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:22px 24px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(13,43,51,0.04);
+    transition:border-color 0.15s, box-shadow 0.15s;
+  }
+  .post-card:hover{ border-color:var(--cyan); box-shadow:0 4px 14px rgba(13,43,51,0.08); }
+  .post-card .data{
+    font-family:'Inter',sans-serif;
+    font-size:11px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:8px;
+  }
+  .post-card h2{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+    line-height:1.25;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  .post-card p{
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    line-height:1.55;
+    color:var(--text);
+    margin-bottom:10px;
+  }
+
+  .wa-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:56px;
+    height:56px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 4px 14px rgba(0,0,0,0.25);
+    z-index:999;
+    text-decoration:none;
+  }
+  .wa-float svg{ width:28px; height:28px; }
+  .wa-float:hover{ opacity:0.92; }
+
+  @media (max-width: 640px){
+    header.site{ padding:16px 18px; }
+    header.site .brand span{ font-size:13px; }
+    header.site nav a{ font-size:12px; margin-left:12px; }
+    main{ padding:24px 18px 50px; }
+    h1.page-title{ font-size:26px; }
+    p.page-sub{ font-size:13.5px; }
+    .post-card{ padding:18px 18px; }
+    .post-card h2{ font-size:19px; }
+    .wa-float{ width:50px; height:50px; bottom:16px; right:16px; }
+    .wa-float svg{ width:24px; height:24px; }
+    .contact-row{ gap:10px; flex-direction:column; align-items:center; }
+  }
+
+  img{ max-width:100%; height:auto; }
+  html{ -webkit-text-size-adjust:100%; overflow-x:hidden; }
+  body{ overflow-x:hidden; }
+</style>
+</head>
+<body>
+<header class="site">
+  <a href="index.html" class="brand">
+    <img src="logo.png" alt="Leactis">
+    <span>LEACTIS BLOG</span>
+  </a>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="https://newsletter.leactis.com.br">Newsletter</a>
+  </nav>
+</header>
+
+<main>
+  <h1 class="page-title">Blog Leactis</h1>
+  <p class="page-sub">Conteúdo tributário, jurídico e de gestão, sem enrolação.</p>
+
+                <a href="provimento-259-cnj-livro-diario-cartorios.html" class="post-card">
+    <div class="data">18 de dezembro de 2026</div>
+    <h2>Seu cartório ganhou um livro-caixa <em>oficial</em> — e o CNJ vai conferir</h2>
+    <p>O Provimento 259/2026 do CNJ mudou como cartórios devem lançar e guardar as despesas da serventia, e abriu caminho pra uma fiscalização tributária mais rígida pelas Corregedorias. Veja o que muda e o prazo pra se adequar.</p>
+    <span class="tag">Cartório</span><span class="tag">Compliance</span>
+  </a>
+
+                <a href="prazo-pagamento-cbs-ibs-2027.html" class="post-card">
+    <div class="data">17 de dezembro de 2026</div>
+    <h2>Sua empresa ganhou mais tempo pra pagar a CBS e o IBS em 2027 <em>— mas tem um porém</em></h2>
+    <p>O Ato Conjunto RFB/CGIBS nº 15 cria um regime transitório de pagamento pra CBS e IBS de janeiro a outubro de 2027: prazo maior pro saldo definitivo, mas com recolhimento de um valor estimado todo mês. Veja o calendário e o que isso muda no seu caixa.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+<a href="stf-toffoli-nega-adiamento-reforma-tributaria.html" class="post-card">
+    <div class="data">16 de dezembro de 2026</div>
+    <h2>O STF disse não: a reforma tributária <em>não vai atrasar</em></h2>
+    <p>O ministro Dias Toffoli negou o pedido de liminar de CNA, CNC, CNT e CNS para adiar a cobrança da CBS e do IBS. O cronograma está mantido pra 1º de janeiro de 2027.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+<a href="stf-julgamento-final-escala-5x2.html" class="post-card">
+    <div class="data">16 de dezembro de 2026</div>
+    <h2>O STF decidiu: a escala 5x2 <em>começa hoje mesmo</em></h2>
+    <p>O Plenário encerrou o julgamento das ADIs 8.041 e 8.042 e manteve o cronograma da escala 5x2 sem adiamento. Tem um prazo de 90 dias que pode pegar sua empresa desprevenida.</p>
+    <span class="tag">Trabalhista</span><span class="tag">Gestão</span>
+  </a>
+
+<a href="cooperativas-segundo-prazo-15-dezembro.html" class="post-card">
+    <div class="data">15 de dezembro de 2026</div>
+    <h2>Hoje é o último dia pra sua cooperativa pedir o <em>imposto zerado</em></h2>
+    <p>O prazo que era 31 de outubro foi suspenso na Justiça a pedido da OCB. A Receita e o CGIBS anunciaram, em 4 de dezembro, o novo prazo final: hoje, 15 de dezembro. Veja o que fazer ainda hoje.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+
+        <a href="pis-cofins-creditos-puc-cbs.html" class="post-card">
+    <div class="data">14 de dezembro de 2026</div>
+    <h2>Sobrou crédito de PIS/Cofins? Agora dá pra usar ele pra <em>pagar sua CBS</em></h2>
+    <p>A Receita Federal anunciou hoje a Instrução Normativa RFB nº 2.355, que cria o PUC — Pedido de Utilização de Créditos. O saldo de PIS/Cofins que sobrar até 31 de dezembro pode ser usado direto pra abater a CBS a partir de 2027.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+
+        <a href="tst-fibromialgia-dispensa-discriminatoria.html" class="post-card">
+    <div class="data">14 de dezembro de 2026</div>
+    <h2>Mandar embora assim que ela voltou do atestado saiu <em>caro</em> pra essa imobiliária</h2>
+    <p>O TST manteve condenação ao pagamento em dobro do salário de uma supervisora demitida ao voltar de afastamento pelo INSS por fibromialgia — a Justiça considerou isso dispensa discriminatória.</p>
+    <span class="tag">Trabalhista</span><span class="tag">Compliance</span>
+  </a>
+
+
+        <a href="senado-plenario-aprova-cbs-105-dezembro.html" class="post-card">
+    <div class="data">9 de dezembro de 2026</div>
+    <h2>Confirmado: sua CBS de <em>10,5%</em> passou no Senado inteiro</h2>
+    <p>Horas depois da CAE, o plenário do Senado confirmou nesta quarta (9/12), também por voto simbólico, a alíquota de referência da CBS em 10,5% pra 2027. O texto segue pra promulgação — veja o que saiu junto no pacote e o que fazer agora.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="cae-aprova-aliquota-cbs-105-dezembro.html" class="post-card">
+    <div class="data">9 de dezembro de 2026</div>
+    <h2>Saiu: sua CBS vai custar <em>10,5%</em> em 2027</h2>
+    <p>A CAE do Senado aprovou nesta quarta (9/12), por unanimidade, a alíquota de referência da CBS em 10,5% pra 2027 — 0,8 ponto abaixo dos 11,3% calculados pelo TCU. O texto segue pro plenário, que pode votar ainda hoje.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="tjsp-administrador-prova-dano-nexo-causal.html" class="post-card">
+    <div class="data">9 de dezembro de 2026</div>
+    <h2>Administrador só paga pelo erro se <em>tiverem prova do estrago</em></h2>
+    <p>O TJ-SP reformou condenação de R$ 6,7 milhões contra um ex-administrador: existe presunção de culpa, mas ela não dispensa prova do dano e do nexo causal. Veja o que isso muda pra quem administra a própria empresa.</p>
+    <span class="tag">Empresarial</span><span class="tag">Jurídico</span>
+  </a>
+
+    <a href="cae-adia-votacao-cbs-9-dezembro.html" class="post-card">
+    <div class="data">8 de dezembro de 2026</div>
+    <h2>A votação da sua CBS <em>foi adiada de novo</em> — e o prazo continua correndo</h2>
+    <p>A CAE do Senado adiou para quarta-feira (9/12) a leitura do relatório que fixa a alíquota da CBS pra 2027. O relator pediu mais 24h pra negociar com a Receita e a Fazenda. O prazo final continua sendo 15 de dezembro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="ajuste-regulamento-cbs-ibs-dezembro-2026.html" class="post-card">
+    <div class="data">7 de dezembro de 2026</div>
+    <h2>O governo mexeu de novo nas regras da CBS e do IBS — e isso <em>passa pela sua nota, pelo seu brinde e até pelo seu imóvel</em></h2>
+    <p>Decreto 13.194/2026 e Resolução CGIBS nº 23/2026, publicados em 2 de dezembro, ajustam pela segunda vez os regulamentos da CBS e do IBS: nota fiscal com erro, brindes, pagamento antecipado e regras novas pra quem compra ou vende imóvel.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="transicao-escala-6x1-dezembro-2026.html" class="post-card">
+    <div class="data">7 de dezembro de 2026</div>
+    <h2>Faltam 9 dias e a escala 6x1 <em>já era</em> (mesmo com o STF zerado)</h2>
+    <p>A liminar do ministro Flávio Dino mantém o fim da escala 6x1 a partir de 16 de dezembro, mesmo depois de o ministro Fux ter zerado a votação no STF. Veja as regras de transição e o que fazer antes do prazo.</p>
+    <span class="tag">Trabalhista</span><span class="tag">Compliance</span>
+  </a>
+
+    <a href="cae-vota-aliquota-cbs-8-dezembro.html" class="post-card">
+    <div class="data">5 de dezembro de 2026</div>
+    <h2>Nesta terça decidem <em>quanto vai custar sua CBS</em> em 2027</h2>
+    <p>A Comissão de Assuntos Econômicos do Senado marcou pra terça-feira (8/12) a votação da alíquota de referência da CBS. O relator ainda não apresentou parecer, e o setor de transporte já entrou pedindo um número menor. Veja o que está em jogo.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="stf-toffoli-5-dias-adiamento-cbs.html" class="post-card">
+    <div class="data">3 de dezembro de 2026</div>
+    <h2>O STF deu <em>5 dias</em> pro governo dizer se a reforma tributária atrasa</h2>
+    <p>O ministro Dias Toffoli deu 5 dias pro Governo Federal e pro Congresso se manifestarem sobre um pedido pra adiar a cobrança cheia da CBS, hoje prevista pra 1º de janeiro de 2027. Veja o que está em jogo e o que fazer enquanto isso não se resolve.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="simples-nacional-resolucao-196-ibs-cbs-2027.html" class="post-card">
+    <div class="data">24 de novembro de 2026</div>
+    <h2>O Comitê Gestor <em>definiu as regras</em> do Simples Nacional pra 2027 — e tem prazo rodando já em dezembro</h2>
+    <p>A Receita Federal divulgou a Resolução CGSN nº 196/2026, que ajusta o Simples Nacional pra entrada gradual da CBS e do IBS entre 2027 e 2033 — e já traz uma regra de transição que pega notas emitidas e não pagas até 31 de dezembro deste ano.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+<a href="tst-apelido-racista-padaria.html" class="post-card">
+    <div class="data">23 de novembro de 2026</div>
+    <h2>Chamar funcionário de <em>"negão" sem parar</em> saiu caro pras duas padarias dele</h2>
+    <p>TST manteve condenação de R$ 10 mil por "racismo recreativo" depois que um gerente chamou repetidamente um funcionário de "negão", mesmo após pedido pra parar. Veja o que isso significa pra quem tem equipe.</p>
+    <span class="tag">Gestão</span><span class="tag">Compliance</span>
+  </a>
+
+
+    <a href="cbs-durigan-senado-tcu-explicacao.html" class="post-card">
+    <div class="data">19 de novembro de 2026</div>
+    <h2>O ministro foi ao Senado prometer <em>8,5%</em> de CBS — e saiu com um pedido pro TCU se explicar</h2>
+    <p>Durigan foi à CAE do Senado defender os 11,3% da CBS prometendo carga efetiva de 8,5%. Não bastou: um dia depois, a comissão aprovou pedido formal pro TCU detalhar a conta por trás do número. Prazo pro Senado decidir continua em 15 de dezembro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="tjsp-suspende-liminares-ibs-cbs-icms.html" class="post-card">
+    <div class="data">18 de novembro de 2026</div>
+    <h2>Empresa tirou o IBS e a CBS do ICMS na Justiça? O TJSP <em>apertou o pause</em></h2>
+    <p>O presidente do TJSP suspendeu os efeitos de dez decisões (3 sentenças e 7 liminares) que tinham excluído o IBS e a CBS da base de cálculo do ICMS, a pedido do Estado de São Paulo, que estima perder R$ 10,2 bilhões em 2027. Veja o que isso muda pra quem já ganhou essa causa ou pensa em entrar com ela.</p>
+    <span class="tag">Tributário</span><span class="tag">Compliance</span>
+  </a>
+
+  <a href="stj-tema-929-devolucao-dobro-cobranca-indevida.html" class="post-card">
+    <div class="data">18 de novembro de 2026</div>
+    <h2>Cobrar <em>errado</em> agora sempre sai caro</h2>
+    <p>O STJ fixou o Tema 929: a devolução em dobro de cobrança indevida ao consumidor não exige mais prova de má-fé do fornecedor e passa a valer até pra cobrança antiga. Veja o que muda pra quem fatura cliente.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="nf-e-notas-tecnicas-prorrogadas-14-dezembro.html" class="post-card">
+    <div class="data">17 de novembro de 2026</div>
+    <h2>Prorrogaram de novo: a nota que ia travar em 16/11 só trava em <em>14 de dezembro</em></h2>
+    <p>Receita Federal e Comitê Gestor do IBS adiaram, em aviso de 12 de novembro, o cronograma de Notas Técnicas ligadas ao Split Payment, ao Simples Nacional e ao valor do produto na nota. Mas duas mudanças da mesma leva já valem desde ontem.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="pl-5854-retencao-dividendos-15.html" class="post-card">
+    <div class="data">17 de novembro de 2026</div>
+    <h2>Pode vir aí: <em>15% de imposto</em> sobre todo dividendo que você receber</h2>
+    <p>O PL 5854/2026, protocolado pelo PT em 13 de novembro, propõe reter 15% de IR sobre lucros e dividendos pagos a pessoa física desde o primeiro real. Ainda é só projeto — veja como é hoje, o que muda se virar lei e o que fazer agora.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="reducao-30-profissoes-regulamentadas.html" class="post-card">
+    <div class="data">17 de novembro de 2026</div>
+    <h2>Prestador de serviço: seu contrato social pode estar te fazendo <em>pagar mais imposto em 2027</em></h2>
+    <p>Profissões regulamentadas podem pagar 30% menos de IBS e CBS, mas o desconto depende do que está escrito no contrato social. Veja quem tem direito, o que a empresa precisa cumprir e o que revisar ainda em 2026.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="cgibs-dispensa-cnpj-produtor-rural-transportador-2028.html" class="post-card">
+    <div class="data">16 de novembro de 2026</div>
+    <h2>Produtor rural e motorista autônomo podem continuar <em>sem CNPJ até 2028</em></h2>
+    <p>O CGIBS aprovou ajustes no Regulamento do IBS e anunciou que produtor rural pessoa física e transportador autônomo de carga podem continuar usando CPF, sem CNPJ, de 2027 até o fim de 2028. A DeRE também ganhou mais um mês de prazo.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="bem-familia-garantia-divida-empresa.html" class="post-card">
+    <div class="data">16 de novembro de 2026</div>
+    <h2>Não era sócia da empresa — mas quase perdeu a casa pela <em>dívida dela</em></h2>
+    <p>A Justiça do Paraná livrou da penhora o imóvel de uma mulher que não é sócia da empresa que tomou o empréstimo — mesmo ela morando no mesmo endereço de um dos sócios. Entenda quando sua casa está protegida de dívida de empresa.</p>
+    <span class="tag">Jurídico</span><span class="tag">Imobiliário</span>
+  </a>
+
+    <a href="cbs-audiencias-senado-novembro.html" class="post-card">
+    <div class="data">13 de novembro de 2026</div>
+    <h2>As empresas entraram na <em>briga pelos 11,3%</em> da CBS</h2>
+    <p>O TCU entregou ao Senado o cálculo da alíquota da CBS (11,3%) e as audiências públicas começaram em 11 de novembro. Deputados descartaram adiar a reforma, mas o setor privado já pressiona por um número menor. Prazo final: 15 de dezembro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="programa-conformidade-reforma-tributaria-2027.html" class="post-card">
+    <div class="data">12 de novembro de 2026</div>
+    <h2>Errou de boa-fé na reforma tributária? A Receita <em>não vai multar</em> — mas só até 31 de dezembro</h2>
+    <p>A Receita Federal anunciou, em 11 de novembro, o Programa de Conformidade da Reforma Tributária para 2027: quem agir de boa-fé não é multado por erro, mas inconsistências já identificadas precisam ser corrigidas até 31 de dezembro de 2026.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="cbs-estimativa-janeiro-fevereiro-2027.html" class="post-card">
+    <div class="data">12 de novembro de 2026</div>
+    <h2>Sua empresa vai poder <em>estimar</em> o valor da CBS nos dois primeiros meses de 2027</h2>
+    <p>A Receita Federal anunciou uma regra opcional de transição pra CBS: calcular por estimativa em janeiro e fevereiro de 2027 e ajustar depois, enquanto o Split Payment não está totalmente pronto.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="prescricao-dez-anos-ex-dirigente-associacao.html" class="post-card">
+    <div class="data">11 de novembro de 2026</div>
+    <h2>O prazo pra cobrar o ex-presidente da sua associação não é de 3 anos — é de <em>10</em></h2>
+    <p>O STJ decidiu que associação de moradores, clube, ONG e sindicato têm 10 anos — não 3 — pra cobrar prejuízo causado por ex-dirigente. Veja o que muda se você dirige ou já dirigiu uma dessas entidades.</p>
+    <span class="tag">Jurídico</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="imposto-seletivo-aliquotas-produto-emendas.html" class="post-card">
+    <div class="data">10 de novembro de 2026</div>
+    <h2>Cigarro vai custar <em>66,7% mais caro</em> — e hoje é o último dia pra tentar mudar isso</h2>
+    <p>A tabela completa de alíquotas do Imposto Seletivo por produto saiu: cigarro sobe 66,7%, cerveja 4,2%. E hoje fecha o prazo de emendas no Congresso — mais de 30 já foram apresentadas.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="icms-difal-pis-cofins-credito-recuperar.html" class="post-card">
+    <div class="data">9 de novembro de 2026</div>
+    <h2>O STJ tirou o Difal da conta do <em>PIS e da Cofins</em></h2>
+    <p>O STJ fixou o Tema 1.372: o Difal do ICMS não entra na base do PIS e da Cofins. E uma distribuidora de São Paulo já usou isso pra recuperar dinheiro pago a mais nos últimos anos.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="petrobras-pede-prazo-sem-multa-reforma.html" class="post-card">
+    <div class="data">9 de novembro de 2026</div>
+    <h2>Até a <em>Petrobras</em> pediu um tempo sem multa pra reforma tributária</h2>
+    <p>A presidente da Petrobras confirmou que a estatal pediu à Fazenda um período de transição sem multa na reforma tributária. Se até a maior pagadora de imposto do país está com esse medo, veja o que isso diz sobre a sua empresa.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="oab-pede-adiamento-reforma-2028.html" class="post-card">
+    <div class="data">6 de novembro de 2026</div>
+    <h2>Pediram pra adiar a reforma pra 2028. O governo disse <em>quase não</em></h2>
+    <p>A OAB pediu pra empurrar pra 2028 a troca do PIS/Cofins pela CBS e o Imposto Seletivo. O governo disse que mantém janeiro de 2027 — mas admite, nos bastidores, um atraso de até 6 meses.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="adi-8041-stf-escala-6x1-audiencia.html" class="post-card">
+    <div class="data">6 de novembro de 2026</div>
+    <h2>Tentaram <em>adiar</em> o fim da escala 6x1 — e o STF disse não (por enquanto)</h2>
+    <p>A CNC foi ao STF (ADI 8.041) pedir mais prazo pra implementar o fim da escala 6x1. O ministro Flávio Dino não concedeu a liminar — o prazo de 16 de dezembro continua valendo.</p>
+    <span class="tag">Gestão</span><span class="tag">Compliance</span>
+  </a>
+
+    <a href="imposto-seletivo-mp-aliquotas-fevereiro-2027.html" class="post-card">
+    <div class="data">5 de novembro de 2026</div>
+    <h2>Saíram as alíquotas do Imposto Seletivo — e já tem <em>data pra cobrar</em></h2>
+    <p>A MP 1.399/2026, publicada na noite de 4 de novembro, definiu as alíquotas do Imposto Seletivo para 2027. A cobrança começa em 2 de fevereiro, por conta da noventena. Veja o que já está confirmado e o que ainda falta.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="tst-dirigente-cooperativa-estabilidade.html" class="post-card">
+    <div class="data">4 de novembro de 2026</div>
+    <h2>Virar diretor de cooperativa <em>não garantiu</em> o emprego desse funcionário</h2>
+    <p>O TST negou estabilidade a um empregado que alegava ser diretor de cooperativa pra evitar a demissão. Decisão divulgada em 2 de novembro mostra quando essa proteção vale de verdade — e quando não vale.</p>
+    <span class="tag">Gestão</span><span class="tag">Compliance</span>
+  </a>
+
+    <a href="imposto-seletivo-mp-congresso-novembro.html" class="post-card">
+    <div class="data">3 de novembro de 2026</div>
+    <h2>A MP do "imposto do pecado" <em>finalmente vai pro Congresso</em></h2>
+    <p>Quase um mês depois do prazo ter vencido sem decisão, o governo prepara o envio da MP que regulamenta o Imposto Seletivo. A cobrança começa em fevereiro de 2027, mantendo a carga do IPI — o aumento de verdade só chega em 2028.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="nfse-nacional-obrigatoria-simples-nacional.html" class="post-card">
+    <div class="data">2 de novembro de 2026</div>
+    <h2>A nota do seu salão (ou escritório) <em>trocou de sistema</em> nesse fim de semana</h2>
+    <p>Desde domingo (1º), ME e EPP do Simples Nacional que prestam serviço só podem emitir a NFS-e pelo Emissor Nacional. Veja se sua empresa já está no sistema certo — e não confunda com a obrigação de CBS e IBS, que só chega em janeiro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="tst-vendedora-claro-depressao-indenizacao.html" class="post-card">
+    <div class="data">30 de outubro de 2026</div>
+    <h2>Cobrar <em>meta demais</em> de uma vendedora saiu caro pra Claro</h2>
+    <p>O TST manteve a condenação de R$ 80 mil por depressão relacionada ao trabalho, reconhecendo assédio moral e cobrança excessiva de metas. E isso não depende da multa da NR-1 estar suspensa.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="cbs-113-prestadores-servico-autonomo.html" class="post-card">
+    <div class="data">29 de outubro de 2026</div>
+    <h2>A conta real da CBS: seu preço vai subir <em>mais do que você imaginava</em></h2>
+    <p>Prestador de serviço no lucro presumido sai pior: paga 3,65% hoje, vai pra 11,3% de CBS e aproveita menos crédito que a indústria. E somando com o IBS, o IVA brasileiro pode virar o maior do mundo.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="tcu-aprova-aliquota-cbs-113.html" class="post-card">
+    <div class="data">28 de outubro de 2026</div>
+    <h2>O TCU bateu o martelo: sua CBS vai custar <em>mais que o esperado</em> em 2027</h2>
+    <p>O TCU aprovou nesta quarta-feira (28) a alíquota de referência da CBS em 11,3% — acima da estimativa de 9,21% que o mercado vinha usando. Veja o que isso muda pra sua conta de 2027.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="stj-paternidade-registro-dna-acordo.html" class="post-card">
+    <div class="data">28 de outubro de 2026</div>
+    <h2>Nem acordo, nem exame de DNA bastam pra trocar o <em>pai no registro</em></h2>
+    <p>O STJ confirmou que mudar quem é o pai no registro de nascimento exige ação judicial própria, com produção de provas — mesmo quando as partes já fizeram acordo e o exame de DNA deu positivo.</p>
+    <span class="tag">Jurídico</span><span class="tag">Cartório</span>
+  </a>
+
+    <a href="cbs-ibs-aliquota-prazo-30-outubro.html" class="post-card">
+    <div class="data">26 de outubro de 2026</div>
+    <h2>Esta sexta (30) tem <em>dois prazos</em> da reforma se cruzando</h2>
+    <p>O TCU tem até sexta pra mandar ao Senado o cálculo da alíquota da CBS — com estimativa não oficial de quase 28% somando CBS e IBS. E a mesma sexta é o último dia pra empresa do Simples escolher o regime de IBS e CBS de 2027.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="lc238-2026-perdao-divida-mei.html" class="post-card">
+    <div class="data">26 de outubro de 2026</div>
+    <h2>Sua dívida de MEI pode ter acabado de ser <em>perdoada</em></h2>
+    <p>A Lei Complementar nº 238/2026 perdoa débito federal de MEI constituído até 13 de outubro e aumenta o teto de faturamento para R$ 110 mil em 2027 e R$ 140 mil em 2028. Veja o que é automático e o que exige atenção.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="consulta-fornecedor-ibs-cbs-simples-nacional.html" class="post-card">
+    <div class="data">23 de outubro de 2026</div>
+    <h2>Seu fornecedor vai te dar crédito de IBS e CBS? Agora dá pra <em>checar</em></h2>
+    <p>A Receita Federal liberou uma consulta pelo CNPJ pra você ver se seu fornecedor do Simples Nacional vai gerar crédito de IBS e CBS. E o prazo pra essa escolha termina em 30 de outubro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="open-finance-resolucao-conjunta-21.html" class="post-card">
+    <div class="data">23 de outubro de 2026</div>
+    <h2>O Banco Central mudou as regras de quem pode usar os dados do seu <em>Pix</em></h2>
+    <p>Em 22 de outubro, o BC e o CMN aprovaram a Resolução Conjunta nº 21: mais consentimento e mais fiscalização pra quem compartilha seus dados financeiros no Open Finance. Veja o que muda — e o que fazer se você tem uma fintech.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="stf-tema-118-iss-pis-cofins.html" class="post-card">
+    <div class="data">22 de outubro de 2026</div>
+    <h2>O STF tirou o ISS da conta do <em>PIS e da Cofins</em></h2>
+    <p>Em 21 de outubro, o STF concluiu o Tema 118 e decidiu, por 6 votos a 5, que o ISS não entra mais na base de cálculo do PIS e da Cofins. Veja quem pode ter dinheiro a recuperar — e por que a pressa importa.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="aneel-reforma-tributaria-tarifas-energia.html" class="post-card">
+    <div class="data">21 de outubro de 2026</div>
+    <h2>Sua conta de luz também vai <em>sentir a reforma tributária</em></h2>
+    <p>A ANEEL abriu, em 20 de outubro, duas consultas públicas de 10 dias pra decidir como tirar o PIS e a Cofins do preço da energia antes da chegada do IBS e da CBS em 2027. Veja o que está em jogo e quem sente primeiro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+    <a href="stf-itbi-holding-decisao-final.html" class="post-card">
+    <div class="data">21 de outubro de 2026</div>
+    <h2>O STF decidiu: sua holding <em>não paga ITBI</em> pra colocar o imóvel no nome dela</h2>
+    <p>Em 19 de outubro de 2026, o STF concluiu o julgamento do Tema 1.348 e decidiu, por 9 votos a 2, que a imunidade de ITBI também vale para holdings e empresas com atividade imobiliária. Veja o que mudou — e o limite que ainda existe.</p>
+    <span class="tag">Jurídico</span><span class="tag">Imobiliário</span>
+  </a>
+
+    <a href="pec-ipi-imposto-seletivo-2027.html" class="post-card">
+    <div class="data">19 de outubro de 2026</div>
+    <h2>O IPI ia <em>sumir</em> em janeiro — mas o governo quer trazer ele de volta</h2>
+    <p>Pra tapar o buraco de R$ 3,82 bilhões que o atraso do Imposto Seletivo criou, o Ministério da Fazenda estuda uma PEC pra manter o IPI vivo por mais algumas semanas em cigarro, bebida, carro, avião e mineração. Veja se o seu produto está na lista.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+
+    <a href="fim-escala-6x1-jornada-40-horas.html" class="post-card">
+    <div class="data">19 de outubro de 2026</div>
+    <h2>Sua escala 6x1 tem data pra <em>acabar</em></h2>
+    <p>O Congresso promulgou a Emenda Constitucional nº 141/2026: fim da escala 6x1, 2 dias de descanso por semana e jornada caindo de 44h pra 40h em cerca de 14 meses. Veja o que muda e quando.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+
+    <a href="leactis-decreto-sac-atendimento.html" class="post-card">
+    <div class="data">14 de outubro de 2026</div>
+    <h2>Faltam 19 dias pro seu <em>SAC virar alvo de fiscalização</em></h2>
+    <p>O Decreto nº 13.135/2026 reescreve as regras do SAC: espera máxima de 5 minutos, atendimento humano das 8h às 20h e cancelamento imediato em qualquer canal. Vale a partir de 2 de novembro. Veja se sua empresa está no grupo afetado.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+
+    <a href="split-payment-pode-acabar.html" class="post-card">
+    <div class="data">13 de outubro de 2026</div>
+    <h2>Prometeram <em>matar o Split Payment</em> — mas a lei não deixa tão fácil assim</h2>
+    <p>Um presidenciável prometeu extinguir o mecanismo se eleito. Juristas explicam o que a lei realmente exige pra isso acontecer — e por que sua empresa não deve esperar a política se resolver.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="cbs-86-porcento-notas-fiscais.html" class="post-card">
+    <div class="data">10 de outubro de 2026</div>
+    <h2>86% das notas já destacam a CBS — a sua está nesse grupo?</h2>
+    <p>A Receita Federal confirmou que 86% das notas fiscais emitidas por quem é obrigado já destacam a CBS nos últimos 30 dias. Veja quem ainda está de fora e o que isso significa pra 2027.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="imposto-seletivo-mp-atraso.html" class="post-card">
+    <div class="data">7 de outubro de 2026</div>
+    <h2>Nem o governo sabe quanto vai cobrar do imposto do pecado</h2>
+    <p>O prazo que o governo tinha pra definir a alíquota do Imposto Seletivo venceu em 2 de outubro sem decisão — a MP só deve sair depois da eleição. Veja quem fica no escuro pra 2027 e o que isso custa aos cofres públicos.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="tst-professor-cancer-demissao-discriminatoria.html" class="post-card">
+    <div class="data">7 de outubro de 2026</div>
+    <h2>Demitir funcionário em tratamento de câncer saiu caro pra essa faculdade</h2>
+    <p>O TST mandou reintegrar um professor de 65 anos, com quase 30 anos de casa, demitido durante tratamento de linfoma — e pagar R$ 20 mil de indenização. Veja o que isso muda pra quem tem funcionário.</p>
+    <span class="tag">Gestão</span><span class="tag">Compliance</span>
+  </a>
+
+  <a href="nf-e-adiamento-notas-tecnicas-outubro.html" class="post-card">
+    <div class="data">6 de outubro de 2026</div>
+    <h2>Sua nota ganhou 3 semanas de folga — mas o motivo não é pra você relaxar</h2>
+    <p>A Receita Federal e o ENCAT adiaram o cronograma de três notas técnicas da NF-e ligadas à Reforma Tributária. Homologação vai de 5 para 26 de outubro, e produção fica pra 16 de novembro de 2026. Veja o que muda e por que a folga é armadilha.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="nt-2026-004-cte-contingencia-offline.html" class="post-card">
+    <div class="data">5 de outubro de 2026</div>
+    <h2>Seu frete vai ganhar uma nota com cara nova</h2>
+    <p>O governo aprovou a Nota Técnica 2026.004, que muda CT-e, NFCom, BP-e, NF3e, NFAg e NFGás: campo novo de valor líquido e contingência offline pro caminhão sem internet. Veja o que muda e quando.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="leactis-plano-saude-falso-coletivo.html" class="post-card">
+    <div class="data">5 de outubro de 2026</div>
+    <h2>Seu plano de saúde "empresarial" pode ser um blefe</h2>
+    <p>O TJ/PB reconheceu como "falso coletivo" um plano que só cobria um casal de sócios e o filho deles — e mandou aplicar o teto de reajuste de plano individual, com devolução de valores. Veja se o seu também pode estar nessa.</p>
+    <span class="tag">Jurídico</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="split-payment-fase-testes-outubro.html" class="post-card">
+    <div class="data">4 de outubro de 2026</div>
+    <h2>O Split Payment saiu do papel: começam os testes de verdade</h2>
+    <p>A partir de 15 de outubro, a Receita Federal começa a testar, com maquininhas e fintechs de verdade, a integração com a Plataforma Pública do Split Payment. Veja o que isso muda — e o que ainda não muda — pra você.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="ibs-cbs-nfse-nfcom-outubro.html" class="post-card">
+    <div class="data">1º de outubro de 2026</div>
+    <h2>Hoje sua nota de serviço também entrou na reforma</h2>
+    <p>A partir de hoje, prestadores de serviço fora do Simples Nacional precisam destacar os campos de IBS e CBS na NFS-e e na NFCom. Veja se sua empresa está no grupo de hoje ou só entra em dezembro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="prazo-simples-nacional-prorrogado-outubro.html" class="post-card">
+    <div class="data">30 de setembro de 2026</div>
+    <h2>O prazo pra escolher seu imposto de 2027 ganhou mais 15 dias</h2>
+    <p>A Receita Federal prorrogou até 15 de outubro o prazo pra empresas do Simples Nacional escolherem o regime de 2027. Veja o que mudou — e por que "mais tempo" não é motivo pra relaxar.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="liminar-ibs-cbs-fora-icms.html" class="post-card">
+    <div class="data">28 de setembro de 2026</div>
+    <h2>Uma empresa já conseguiu pagar menos ICMS por causa da Reforma</h2>
+    <p>Uma liminar da 16ª Vara da Fazenda Pública de São Paulo, concedida em 9 de setembro de 2026, autorizou uma empresa a excluir o IBS e a CBS da base de cálculo do ICMS. Veja o que aconteceu e se isso pode valer pra você também.</p>
+    <span class="tag">Tributário</span><span class="tag">Jurídico</span>
+  </a>
+
+  <a href="stj-dissolucao-sociedade-apuracao-haveres.html" class="post-card">
+    <div class="data">28 de setembro de 2026</div>
+    <h2>Sem contrato claro entre sócios, até a Justiça se perde nas contas</h2>
+    <p>O STJ mandou o TJ-SP julgar de novo uma disputa entre sócios que já dura anos, porque a decisão anterior não respondeu perguntas básicas sobre a saída de um sócio. Veja o que aprender com esse caso.</p>
+    <span class="tag">Jurídico</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="duimp-ibs-cbs-importacao.html" class="post-card">
+    <div class="data">27 de setembro de 2026</div>
+    <h2>A partir de hoje, sua importação já fala a língua do IBS e da CBS</h2>
+    <p>Em 27 de setembro, a DUIMP entrou no ar com campos novos de IBS e CBS. Ainda não tem cobrança — mas quem deixar pra testar depois vai brigar com nota travada em 2027.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="split-payment-manual-tecnico-completo.html" class="post-card">
+    <div class="data">25 de setembro de 2026</div>
+    <h2>O manual de instruções do Split Payment finalmente saiu inteiro</h2>
+    <p>Em 23 de setembro, a Receita Federal e o CGIBS fecharam o conjunto completo dos seis manuais técnicos da Plataforma Pública do Split Payment. Entenda o que saiu, quem mexe nisso e o que muda pra você.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="postos-combustivel-debito-zero-credito-zero.html" class="post-card">
+    <div class="data">25 de setembro de 2026</div>
+    <h2>Débito zero, crédito zero? Não bem assim</h2>
+    <p>No regime monofásico de IBS/CBS, o posto não recolhe imposto na venda do combustível — mas paga IBS/CBS nas despesas da operação. Entenda por que isso gera crédito, quem acumula mais e como funciona o ressarcimento em dinheiro.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="nr1-riscos-psicossociais-prorrogacao-90-dias.html" class="post-card">
+    <div class="data">25 de setembro de 2026</div>
+    <h2>A multa da NR-1 quase voltou essa semana — mas não voltou</h2>
+    <p>O prazo que terminaria dia 23 de setembro foi prorrogado por mais 90 dias pelo STF. Veja o que muda — e o que continua igual — pra quem tem funcionário.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="conformidade-ibs-cbs-levantamento-qive.html" class="post-card">
+    <div class="data">24 de setembro de 2026</div>
+    <h2>4 em cada 10 empresas ainda estão devendo lição de casa pro IBS e CBS</h2>
+    <p>Levantamento da plataforma Qive, divulgado em 23 de setembro, analisou 226 milhões de notas fiscais e mostra que 40,71% das empresas do regime normal ainda não fecharam a conformidade com IBS e CBS. Veja onde mora o maior risco: o seu fornecedor.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="forca-tarefa-reforma-tributaria-tira-duvidas.html" class="post-card">
+    <div class="data">23 de setembro de 2026</div>
+    <h2>A Receita abriu uma central de dúvidas pra reforma tributária</h2>
+    <p>Receita Federal, CFC, Sebrae e Fenacon lançaram, em 18 de setembro, uma força-tarefa e um portal único com calculadora, simulador de DARF e chat de atendimento sobre a Reforma Tributária. Veja o que tem lá — e o que isso não resolve sozinho.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="sucessao-empresarial-fraudulenta-tjsp.html" class="post-card">
+    <div class="data">18 de setembro de 2026</div>
+    <h2>Fechou numa sexta, reabriu na segunda com outro nome — a dívida seguiu junto</h2>
+    <p>O TJ-SP reconheceu sucessão empresarial fraudulenta numa agência dos Correios que fechou e reabriu com outro nome no mesmo endereço, com a família do antigo dono no comando. Veja o que isso significa se você está pensando em reestruturar seu negócio.</p>
+    <span class="tag">Jurídico</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="cooperativas-ibs-cbs-regime-especifico.html" class="post-card">
+    <div class="data">21 de setembro de 2026</div>
+    <h2>Sua cooperativa tem até 31 de outubro pra não pagar imposto à toa</h2>
+    <p>A Receita Federal e o Comitê Gestor do IBS abriram, em 18 de setembro, a orientação pra cooperativas pedirem o regime que zera IBS e CBS em várias operações. A janela fecha em 31 de outubro de 2026.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="assedio-eleitoral-empresas-2026.html" class="post-card">
+    <div class="data">21 de setembro de 2026</div>
+    <h2>9 em cada 10 processos de assédio eleitoral têm uma empresa no meio</h2>
+    <p>Levantamento do TST e do CSJT mostra que 91,9% dos processos de assédio eleitoral analisados envolvem a própria empresa — e desde julho a Justiça do Trabalho avisa automaticamente o Ministério Público. Veja o que muda pra quem tem funcionário.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="calculadora-cbs-ibs-simples-nacional.html" class="post-card">
+    <div class="data">18 de setembro de 2026</div>
+    <h2>Faltam 12 dias — e a Receita te deu uma calculadora pra não decidir no escuro</h2>
+    <p>A Receita Federal lançou hoje a Calculadora de Tributos sobre o Consumo, pra empresas do Simples Nacional simularem CBS e IBS antes do prazo de 30 de setembro. E garantiu: dá pra rever a escolha depois.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="stj-suspende-processos-aluguel-temporada-condominio.html" class="post-card">
+    <div class="data">18 de setembro de 2026</div>
+    <h2>Alugou seu apê pelo Airbnb? A Justiça apertou o pause em todo o país</h2>
+    <p>O STJ divulgou, em 17 de setembro, a suspensão nacional de todos os processos que discutem se a cláusula de "uso residencial" da convenção do condomínio já basta pra proibir aluguel de temporada por plataforma digital. Veja o que fazer.</p>
+    <span class="tag">Imobiliário</span><span class="tag">Jurídico</span>
+  </a>
+
+  <a href="split-payment-cronograma-2027-2028.html" class="post-card">
+    <div class="data">17 de setembro de 2026</div>
+    <h2>Split Payment não vai comer seu cartão em 2027 — mas não é desculpa pra deixar pra depois</h2>
+    <p>A Receita Federal confirmou: o split payment começa em 2027 de forma opcional e só entre empresas — cartão, PF e MEI ficam de fora dessa primeira fase. A obrigatoriedade geral só vem em 2028.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="stf-itbi-imunidade-holding-imobiliaria.html" class="post-card">
+    <div class="data">16 de setembro de 2026</div>
+    <h2>Sua holding pode ter que pagar ITBI pra colocar o imóvel no nome dela — e nem o STF sabe ainda</h2>
+    <p>O STF suspendeu de novo, em 2 de setembro de 2026, o julgamento que decide se holdings imobiliárias pagam ITBI ao receber imóvel em troca de capital social. Mais de 300 processos aguardam a decisão. Veja o que fazer enquanto isso.</p>
+    <span class="tag">Jurídico</span><span class="tag">Imobiliário</span>
+  </a>
+
+  <a href="justica-gratuita-adc80-5-mil.html" class="post-card">
+    <div class="data">15 de setembro de 2026</div>
+    <h2>O STF pôs um número na Justiça gratuita: R$ 5 mil</h2>
+    <p>O STF julgou a ADC 80 e decidiu: quem ganha até R$ 5 mil por mês tem presunção automática de que não tem como pagar o processo. Quem ganha mais precisa provar, com documento, que não tem condições.</p>
+    <span class="tag">Jurídico</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="cbs-aliquota-referencia-tcu.html" class="post-card">
+    <div class="data">15 de setembro de 2026</div>
+    <h2>Nem a Receita sabe quanto imposto você vai pagar em 2027</h2>
+    <p>A Receita Federal enviou ao TCU o modelo de cálculo da alíquota da CBS, mas sem estimar o número. O Senado tem até 15 de dezembro para decidir — e o tema já virou disputa eleitoral.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="lc236-teto-multas-tributarias.html" class="post-card">
+    <div class="data">7 de setembro de 2026</div>
+    <h2>A multa da sua empresa pode ter ficado menor sem você saber</h2>
+    <p>A LC 236/2026 mudou o CTN e criou teto para multas tributárias: 75% na regra geral, 100% em fraude e 150% em reincidência. Veja se suas autuações se encaixam.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="stj-honorarios-recuperacao-judicial-tema-1250.html" class="post-card">
+    <div class="data">7 de setembro de 2026</div>
+    <h2>Seu cliente quebrou? O STJ decidiu quem paga o advogado na briga pelo crédito</h2>
+    <p>O STJ concluiu o julgamento do Tema 1250: quando você cobra dívida de um cliente ou fornecedor em recuperação judicial ou falência, agora há regra clara sobre quem paga o advogado da outra parte.</p>
+    <span class="tag">Jurídico</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="uniforme-dano-moral-trt2.html" class="post-card">
+    <div class="data">4 de setembro de 2026</div>
+    <h2>Mandar funcionária emagrecer pra caber no uniforme saiu caro pro Burger King</h2>
+    <p>O TRT-2 manteve indenização de R$ 20 mil por dano moral e reconheceu rescisão indireta depois que uma funcionária foi orientada a emagrecer para caber no uniforme. Veja o que isso significa pra quem tem funcionário fardado.</p>
+    <span class="tag">Gestão</span><span class="tag">Compliance</span>
+  </a>
+
+  <a href="nr1-riscos-psicossociais-prazo-setembro.html" class="post-card">
+    <div class="data">2 de setembro de 2026</div>
+    <h2>Faltam 3 semanas pra multa da NR-1 voltar a valer</h2>
+    <p>O STF suspendeu por 90 dias as multas da NR-1 sobre riscos psicossociais. A trégua termina por volta de 23 de setembro de 2026. Veja o que continua obrigatório e o que fazer antes do prazo acabar.</p>
+    <span class="tag">Compliance</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="simples-nacional-opcao-2027.html" class="post-card">
+    <div class="data">27 de agosto de 2026</div>
+    <h2>A partir de 1º de setembro, sua empresa escolhe o imposto de 2027</h2>
+    <p>De 1º a 30 de setembro de 2026 abre a janela pra pedir opção pelo Simples Nacional em 2027 — já com IBS e CBS dentro do regime, no lugar do PIS/Cofins. Veja as datas e o que fazer.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="resumo-diario-26-08.html" class="post-card">
+    <div class="data">26 de agosto de 2026</div>
+    <h2>Resumo diário: Reforma Tributária — 26/08</h2>
+    <p>Novas regras técnicas para nota fiscal eletrônica e confirmação de que o Simples Nacional tradicional fica fora do split payment em 2027. Veja o que mudou nas últimas 48h.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="pis-cofins-credito-insumo.html" class="post-card">
+    <div class="data">21 de agosto de 2026</div>
+    <h2>PIS/Cofins: o crédito que quase toda empresa esquece de pegar</h2>
+    <p>Toda revisão tributária que fazemos encontra pelo menos um crédito de PIS/Cofins esquecido. Entenda o teste que a Justiça usa pra decidir o que conta como insumo.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="giro-tributario-17-a-21-agosto.html" class="post-card">
+    <div class="data">Semana de 17 a 21 de agosto de 2026</div>
+    <h2>Giro Tributário: o que mudou no seu bolso essa semana</h2>
+    <p>STF proíbe IPTU maior por causa do tamanho do imóvel, Receita abre transação com desconto de até 70% e reforma tributária adia prazo da nota fiscal.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="leactis-giro-tributario-agosto.html" class="post-card">
+    <div class="data">Semana de 17 a 21 de agosto de 2026</div>
+    <h2>Giro Tributário: o que mudou no seu bolso essa semana</h2>
+    <p>STF proíbe IPTU maior por causa do tamanho do imóvel, Receita abre transação com desconto de até 70% e reforma tributária adia prazo da nota fiscal.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="simples-nacional-regime-hibrido-setembro.html" class="post-card">
+    <div class="data">20 de agosto de 2026</div>
+    <h2>Sua empresa contrata prestadores de serviços? Você pode estar deixando dinheiro na mesa</h2>
+    <p>Empresas do Simples Nacional têm até 30 de setembro de 2026 para decidir entre o modelo tradicional e o regime híbrido de IBS/CBS. Essa escolha pode significar ganhar ou perder contratos B2B.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="esocial-alem-da-obrigacao.html" class="post-card">
+    <div class="data">12 de agosto de 2026</div>
+    <h2>O eSocial não é só burocracia — ele fala sobre o seu negócio inteiro</h2>
+    <p>Você olha para o eSocial só como uma obrigação mensal? Ele concentra dados de folha, riscos e afastamentos que podem impactar sua carga tributária.</p>
+    <span class="tag">Gestão</span><span class="tag">Tributário</span>
+  </a>
+
+  <a href="reforma-tributaria-revisao-contratual.html" class="post-card">
+    <div class="data">10 de agosto de 2026</div>
+    <h2>Seu contrato ainda fala a língua do imposto antigo?</h2>
+    <p>A Reforma Tributária mudou a regra do jogo, mas muito contrato continua com cláusula pensada pro sistema antigo. Entenda o que revisar antes que isso vire briga.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="carf-voto-qualidade-stf.html" class="post-card">
+    <div class="data">3 de agosto de 2026</div>
+    <h2>STF pode acabar com o "voto de desempate" que sempre favorecia a Receita</h2>
+    <p>Em 26 de agosto, o STF julga o fim do voto de qualidade no CARF, que hoje desempata a favor do governo em disputas tributárias. Placar parcial: 5 a 1 contra a Fazenda.</p>
+    <span class="tag">Tributário</span><span class="tag">Jurídico</span>
+  </a>
+
+  <a href="ibs-cbs-nota-fiscal-agosto.html" class="post-card">
+    <div class="data">15 de julho de 2026</div>
+    <h2>Em 7 dias sua nota pode simplesmente parar de sair</h2>
+    <p>A partir de 3 de agosto de 2026, o sistema passa a rejeitar automaticamente qualquer NF-e, NFC-e, CT-e ou NFS-e sem os campos de IBS e CBS corretamente preenchidos.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="cazetv-inpi-marca.html" class="post-card">
+    <div class="data">15 de julho de 2026</div>
+    <h2>Uma das marcas mais fortes do país foi barrada pelo INPI</h2>
+    <p>O INPI negou o registro da marca CazéTV por colisão com um registro anterior, Casé, na mesma classe. Entenda por que audiência e faturamento não garantem exclusividade de marca.</p>
+    <span class="tag">Jurídico</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="creditos-postos-combustivel.html" class="post-card">
+    <div class="data">15 de julho de 2026</div>
+    <h2>Seu posto pode ter direito a recuperar dinheiro da Receita a partir de 2027</h2>
+    <p>Postos de combustível podem acumular créditos de IBS/CBS sobre despesas operacionais, mesmo sem crédito na compra do combustível.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="split-payment.html" class="post-card">
+    <div class="data">14 de julho de 2026</div>
+    <h2>Split Payment: o que muda quando o imposto sai antes de cair na sua conta</h2>
+    <p>A Receita já publicou o manual técnico do Split Payment. Entenda, de forma simples, como esse novo mecanismo vai mudar o dinheiro que cai na sua conta a partir de 2027.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="cnpj-alfanumerico.html" class="post-card">
+    <div class="data">11 de julho de 2026</div>
+    <h2>CNPJ Alfanumérico: o que muda para sua empresa a partir de julho</h2>
+    <p>Guia completo sobre o CNPJ alfanumérico: base legal, cronograma de implementação, impacto em sistemas e checklist de adaptação para empresas.</p>
+    <span class="tag">Tributário</span><span class="tag">Gestão</span>
+  </a>
+
+  <a href="cashback-irpf.html" class="post-card">
+    <div class="data">11 de julho de 2026</div>
+    <h2>Cashback do IRPF: o guia completo do lote especial de restituição</h2>
+    <p>Entenda em detalhes o lote especial de restituição automática do IRPF: quem tem direito, base legal, prazos e o que fazer se você não foi contemplado.</p>
+    <span class="tag">Tributário</span><span class="tag">Pessoa Física</span>
+  </a>
+
+  <a href="bets-malha-fina.html" class="post-card">
+    <div class="data">11 de julho de 2026</div>
+    <h2>Ganhou na bet? A Receita já sabe: entenda as regras de declaração</h2>
+    <p>Regras de declaração de ganhos em apostas esportivas, aluguéis e criptoativos no IRPF 2026, e como a Receita usa inteligência artificial para cruzar dados.</p>
+    <span class="tag">Tributário</span><span class="tag">Jurídico</span>
+  </a>
+
+  <a href="painel-dados-ir.html" class="post-card">
+    <div class="data">11 de julho de 2026</div>
+    <h2>Receita abre dados do Imposto de Renda: o que dá para descobrir</h2>
+    <p>A nova plataforma pública de dados do IRPF traz estatísticas anonimizadas por profissão, região e faixa de renda. Entenda o que é possível consultar e por quê.</p>
+    <span class="tag">Tributário</span><span class="tag">Transparência</span>
+  </a>
+
+</main>
+<footer class="site">
+  © Leactis · Conteúdo tributário, jurídico e de gestão, sem enrolação
+  <div class="contact-row">
+    <a href="https://instagram.com/leactis.consultoria" target="_blank">@leactis.consultoria</a>
+    <a href="https://wa.me/5521986956773" target="_blank">WhatsApp (21) 98695-6773</a>
+    <a href="mailto:contato@leactis.com.br">contato@leactis.com.br</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5521986956773" target="_blank" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.61 1.912 6.482L4 29l7.72-1.877A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.818a9.77 9.77 0 0 1-4.98-1.363l-.357-.213-4.583 1.114 1.128-4.464-.234-.367A9.78 9.78 0 0 1 5.182 15c0-5.964 4.854-10.818 10.819-10.818S26.818 9.036 26.818 15 21.965 24.818 16.001 24.818zm5.605-8.14c-.307-.154-1.816-.897-2.098-.999-.281-.103-.486-.154-.69.153-.205.308-.792.999-.97 1.204-.179.205-.358.23-.665.077-.307-.154-1.297-.478-2.47-1.523-.913-.814-1.53-1.82-1.708-2.128-.179-.307-.019-.473.135-.626.138-.138.307-.358.46-.537.154-.18.205-.307.307-.512.103-.205.051-.384-.026-.537-.077-.154-.69-1.663-.945-2.278-.249-.598-.502-.517-.69-.527l-.588-.01c-.205 0-.537.077-.818.384s-1.075 1.05-1.075 2.56 1.1 2.97 1.253 3.175c.154.205 2.166 3.307 5.248 4.637.733.316 1.305.505 1.751.646.735.234 1.404.201 1.933.122.59-.088 1.816-.742 2.072-1.459.256-.716.256-1.331.179-1.459-.077-.128-.282-.205-.589-.358z"/>
+  </svg>
+</a>
+
+<script src="/tracker.js"></script>
+</body>
+</html>
